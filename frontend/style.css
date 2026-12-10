@@ -1,0 +1,138 @@
+
+/* 1. 整个网页 */
+body {
+    background: linear-gradient(to right, #9ccef7, #d604f1);
+    color: #1E293B;
+    font-family: Arial, "Microsoft YaHei", sans-serif;
+    margin: 0;
+    padding: 40px 16px;
+}
+
+/* 2. 页面主体容器 */
+.container {
+    width: 90%;
+    max-width: 720px;
+    box-sizing: border-box;
+    margin: 40px auto;
+    padding: 32px;
+    background-color: white;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+/* 3. 页面顶部标题 */
+.header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.header h1 {
+    color: #1E293B;
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+.header p {
+    color: #64748B;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* 4. 查询标题 */
+h2 {
+    font-size: 20px;
+    margin-bottom: 16px;
+    color:#1E293B;
+
+}
+
+
+
+/* 7. 查询结果区域 */
+.result {
+    margin-top: 20px;
+    padding: 16px;
+    min-height: 48px;
+    background-color: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    color: #334155;
+    box-sizing: border-box;
+}
+/* 按钮区域 */
+.btn{
+    margin-top: 6px;
+    width: 70%;
+    background-color: #2563EB;
+    color: white;
+    border-radius: 6px;
+    padding: 11px 18px;
+    border: none;
+    cursor:pointer;
+}
+/* 输入 */
+.input{
+    width: 70%;
+    max-width: 420px;
+    box-sizing: border-box;
+    padding: 11px 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom:6px;
+}
+
+
+/* ==========================
+   学生信息表格美化
+========================== */
+
+#studentTable {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 16px;
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    overflow: hidden;
+    font-size: 14px;
+}
+
+/* 表头 */
+#studentTable thead {
+    background-color: #EFF6FF;
+    color: #2563EB;
+    padding: 10px;
+}
+
+#studentTable th {
+    padding: 14px 16px;
+    text-align: left;
+    color: #2563EB;
+    font-weight: 600;
+    border-bottom: 1px solid #DBEAFE;
+}
+
+/* 学生信息表格 */
+#studentTable {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+}
+
+/* 表头 */
+#studentTable th {
+    background-color: #E8F0FE;
+    color: #0051ff;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+/* 学生数据 */
+#studentTable td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    color: #334155;
+}
+
